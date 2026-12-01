@@ -14,53 +14,81 @@
 <link rel="icon" type="image/png" href="assets/avatar-A-gameshow.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="disc-bar">Some links on this site are affiliate links. We may earn a commission at no extra cost to you. <a href="disclosure.html">Read the disclosure</a></div>
-<header class="site-head"><div class="wrap">
-<a class="brand" href="index.html"><img src="assets/avatar-A-gameshow.png" alt="StackDuel logo" width="44" height="44">StackDuel</a>
-<nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">How we compare</a><a href="disclosure.html">Disclosure</a></nav>
+<div class="disc"><span class="d-only">Some links are affiliate links: we may earn a commission, at no cost to you.</span><span class="m-only">We may earn from affiliate links.</span> <a href="disclosure.html">Disclosure</a></div>
+<header class="head"><div class="wrap">
+<a class="brand" href="index.html"><span class="logo" aria-hidden="true"><i>A</i><i>B</i></span>StackDuel</a>
+<nav aria-label="Main"><a class="d-only" href="index.html" aria-current="page">Home</a><a href="about.html">How we compare</a><a class="d-only" href="disclosure.html">Disclosure</a></nav>
 </div></header>
 <main>
+<section class="stage hero"><div class="wrap hero-grid">
+<div class="h-intro">
+<span class="chip">Comparison game show · Episode 1 soon</span>
+<div><div class="title-box"><h1><span class="l1">Creator tools,</span> <span class="l2">head to head.</span></h1></div></div>
+<p class="lead">For people selling their first digital product, course, or newsletter. Two tools step up. <b>You guess the winner.</b></p>
+</div>
+<div class="h-extra">
+<div class="ctas"><a class="btn yel d-cta" href="#guess">Play round 1</a><a class="btn" href="about.html">How we compare</a></div>
+<div class="facts"><div><b class="sym">A/B</b><small>two tools, one job</small></div><div><b class="sym">?</b><small>you guess first</small></div><div><b class="sym">✓</b><small>official facts</small></div></div>
+</div>
+<div class="guess" id="guess">
+<div class="top"><span class="rnd">Round 1</span><span class="live">Your guess</span></div>
+<h2>Which tool fits your first newsletter?</h2>
+<div class="buzz">
+<input type="radio" name="g" id="ga"><label class="a" for="ga"><span class="l">A</span><b>Kit</b><small>Tool A</small></label>
+<input type="radio" name="g" id="gb"><label class="b" for="gb"><span class="l">B</span><b>beehiiv</b><small>Tool B</small></label>
+</div>
+<p class="hint"><span class="off">Tap a buzzer to lock in your guess.</span><span class="on">Locked in. The answer drops when the duel goes live.</span></p>
+<span class="stamp" aria-hidden="true">LOCKED IN!</span>
+</div>
+</div></section>
+<div class="tape" aria-hidden="true"><div class="track"><span>Guess first</span><span>✦</span><span>Facts from official pages</span><span>✦</span><span>Date checked</span><span>✦</span><span>No earnings promises</span><span>✦</span><span>Final answer?</span><span>✦</span><span>Guess first</span><span>✦</span><span>Facts from official pages</span><span>✦</span><span>Date checked</span><span>✦</span><span>No earnings promises</span><span>✦</span><span>Final answer?</span><span>✦</span><span>Guess first</span><span>✦</span><span>Facts from official pages</span><span>✦</span><span>Date checked</span><span>✦</span><span>No earnings promises</span><span>✦</span><span>Final answer?</span><span>✦</span><span>Guess first</span><span>✦</span><span>Facts from official pages</span><span>✦</span><span>Date checked</span><span>✦</span><span>No earnings promises</span><span>✦</span><span>Final answer?</span><span>✦</span></div></div>
 
-<section class="hero"><div class="wrap">
-<span class="eyebrow">The comparison game show</span>
-<h1>Creator tools, <span>head to head.</span></h1>
-<p class="lead">Tools for people selling their first digital product, course, or newsletter. Two tools step up. You guess the winner.</p>
-<span class="tag">Final answer?</span>
-<div class="pods" aria-hidden="true"><div><b>Tool A</b><i></i></div><div><b>Tool B</b><i></i></div></div>
+<section class="paper"><div class="wrap">
+<p class="eyebrow">On the show</p>
+<h2 class="t">Latest <span class="mk">duels</span></h2>
+<p class="sub">Two tools, one job. Published only once every fact is checked against the official pages.</p>
+<article class="ink-card duel">
+<div class="vs"><div class="side a"><small>TOOL A</small>Kit</div><div class="mid"><i>VS</i></div><div class="side b"><small>TOOL B</small>beehiiv</div></div>
+<div class="body"><span class="soon">Coming soon</span><p>The full comparison is on its way. Guess your winner now, then come back for the reveal.</p><a class="btn yel" href="duels/kit-vs-beehiiv.html">See the duel page</a></div>
+</article>
 </div></section>
-<section><div class="wrap">
-<h2>Latest duels</h2>
-<div class="card">
-<span class="soon">Coming soon</span>
-<h3><a href="duels/kit-vs-beehiiv.html">Kit vs beehiiv</a></h3>
-<p class="small">The full comparison is on its way. We only publish it once every fact is checked against the official pages.</p>
-<a class="btn" href="duels/kit-vs-beehiiv.html">See the placeholder</a>
-</div>
-</div></section>
-<section class="alt"><div class="wrap">
-<h2>How a duel works</h2>
-<ol class="rules">
-<li><strong>Two tools step up.</strong> Same job, same questions.</li>
-<li><strong>You guess first.</strong> Pick your winner before the reveal.</li>
-<li><strong>We show the facts.</strong> Taken from the official pages, with the date we checked.</li>
+
+<section class="stage sec"><div class="wrap">
+<p class="eyebrow">The rules of the show</p>
+<h2 class="t">How a duel works</h2>
+<p class="sub">Three rounds, same every time. No company pays to be placed, ranked, or praised.</p>
+<ol class="rounds">
+<li class="round"><span class="tag">Round 1</span><h3>Two tools step up.</h3><p>Same job, same questions. Built for people selling their first product, course, or newsletter.</p><span class="num" aria-hidden="true">1</span></li>
+<li class="round"><span class="tag">Round 2</span><h3>You guess first.</h3><p>Pick your winner before the reveal.</p><span class="num" aria-hidden="true">2</span></li>
+<li class="round"><span class="tag">Round 3</span><h3>We show the facts.</h3><p>From the official pages, with the date we checked.</p><span class="num" aria-hidden="true">3</span></li>
 </ol>
-<div class="box"><p><strong>Affiliate disclosure:</strong> some links are affiliate links, so we may earn a commission at no extra cost to you. It never changes the verdict. <a href="disclosure.html">Full disclosure</a> · <a href="about.html">How we compare</a></p></div>
+<p class="note"><strong>Affiliate disclosure:</strong> some links are affiliate links, so we may earn a commission at no extra cost to you. It never changes the verdict. <a href="disclosure.html">Full disclosure</a> · <a href="about.html">How we compare</a></p>
 </div></section>
-<section><div class="wrap">
-<h2>Watch the duels</h2>
-<div class="socials">
-<div><h3>StackDuel</h3><ul><li><a href="https://www.youtube.com/@stackduelhq" rel="noopener" target="_blank">YouTube</a></li><li><a href="https://www.instagram.com/stackduelhq" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.tiktok.com/@stackduel" rel="noopener" target="_blank">TikTok</a></li></ul></div>
-<div><h3>StackDuel Pull</h3><ul><li><a href="https://www.youtube.com/@stackduelpull" rel="noopener" target="_blank">YouTube</a></li><li><a href="https://www.instagram.com/stackduelpull" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.tiktok.com/@stackduelpull" rel="noopener" target="_blank">TikTok</a></li></ul></div>
+
+<section class="paper" id="watch"><div class="wrap">
+<p class="eyebrow">Short videos</p>
+<h2 class="t">Watch the duels</h2>
+<p class="sub">Quick head-to-head videos. Guess the winner before the reveal.</p>
+<div class="ink-card chan solo"><div class="ch-top"><span class="badge">SD</span><h3>StackDuel</h3></div><p>The comparison game show, one duel at a time.</p><ul><li><a class="btn" href="https://www.youtube.com/@stackduelhq" rel="noopener" target="_blank">YouTube <small>@stackduelhq</small></a></li><li><a class="btn" href="https://www.instagram.com/stackduelhq" rel="noopener" target="_blank">Instagram <small>@stackduelhq</small></a></li><li><a class="btn" href="https://www.tiktok.com/@stackduel" rel="noopener" target="_blank">TikTok <small>@stackduel</small></a></li></ul></div>
+</div></section>
+
+<section class="stage closing">
+<div class="tape x1" aria-hidden="true" style="margin-top:-64px"><div class="track"><span>Final answer?</span><span>✦</span><span>Lock it in</span><span>✦</span><span>Next duel soon</span><span>✦</span><span>Final answer?</span><span>✦</span><span>Lock it in</span><span>✦</span><span>Next duel soon</span><span>✦</span><span>Final answer?</span><span>✦</span><span>Lock it in</span><span>✦</span><span>Next duel soon</span><span>✦</span><span>Final answer?</span><span>✦</span><span>Lock it in</span><span>✦</span><span>Next duel soon</span><span>✦</span></div></div>
+<div class="tape rev" aria-hidden="true"><div class="track"><span>Two tools</span><span>✦</span><span>One job</span><span>✦</span><span>You decide</span><span>✦</span><span>Two tools</span><span>✦</span><span>One job</span><span>✦</span><span>You decide</span><span>✦</span><span>Two tools</span><span>✦</span><span>One job</span><span>✦</span><span>You decide</span><span>✦</span><span>Two tools</span><span>✦</span><span>One job</span><span>✦</span><span>You decide</span><span>✦</span></div></div>
+<div class="wrap" style="padding-top:64px">
+<div class="sign">StackDuel</div>
+<p>Two tools step up. You call it. Then we show the facts.</p>
+<a class="btn yel" href="#guess">Play round 1</a>
 </div>
-</div></section>
+</section>
 </main>
-<footer class="site-foot"><div class="wrap">
-<div class="disp" style="font-size:24px">StackDuel</div>
-<div class="foot-links"><a href="index.html">Home</a><a href="about.html">How we compare</a><a href="disclosure.html">Affiliate disclosure</a></div>
+<footer><div class="wrap">
+<div class="wm">StackDuel</div>
+<div class="row"><a href="index.html">Home</a><a href="about.html">How we compare</a><a href="disclosure.html">Affiliate disclosure</a></div>
 <p><strong>Disclosure:</strong> some links on this site are affiliate links. If you sign up through them, we may earn a commission at no extra cost to you. It never changes the verdict. <a href="disclosure.html">Details</a></p>
 <p>StackDuel is an independent comparison brand. Product names belong to their owners and appear as plain text only. We are not affiliated with, endorsed by, or speaking for any of the tools we compare.</p>
 <p>No earnings promises. Your results depend on you, not on the tool you pick.</p>
