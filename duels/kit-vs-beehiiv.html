@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kit vs beehiiv | StackDuel</title>
-<meta name="description" content="Kit vs beehiiv: the full StackDuel comparison is coming soon, checked against the official pages.">
-<meta property="og:type" content="website">
+<title>Kit vs beehiiv: prices at 1,000 and 10,000 subscribers | StackDuel</title>
+<meta name="description" content="Kit vs beehiiv in 4 questions: free plan size, price at 1,000 subscribers, fees on a $20 sale, and price at 10,000. Official USD prices, checked Dec 1, 2026.">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="StackDuel">
-<meta property="og:title" content="Kit vs beehiiv | StackDuel">
-<meta property="og:description" content="Kit vs beehiiv: the full StackDuel comparison is coming soon, checked against the official pages.">
+<meta property="og:title" content="Kit vs beehiiv: who's cheaper at your list size? | StackDuel">
+<meta property="og:description" content="4 questions, official prices, one scoreboard. Checked Dec 1, 2026.">
 <meta property="og:image" content="https://stackduel.github.io/assets/banner-A-gameshow.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../assets/avatar-A-gameshow.png">
@@ -16,6 +16,61 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
+<style>
+/* duel page v2 (2026-12-01): page-only styles, style.css untouched */
+.checked{display:inline-block;margin-top:18px;font-size:15px;font-weight:700;color:var(--stage-mut)}
+.board{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;max-width:560px;margin:26px 0 0;background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--yel),8px 8px 0 3px var(--ink);overflow:hidden}
+.board .tm{padding:14px 10px;text-align:center;font-family:"Lilita One";font-size:clamp(22px,6vw,30px);line-height:1.1}
+.board .tm small{display:block;font-family:"Figtree";font-weight:800;font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.board .tm.a{background:#FFF2BF}.board .tm.b{background:#FFE0E5}
+.board .sc{padding:10px 16px;font-family:"Lilita One";font-size:clamp(40px,11vw,56px);line-height:1;border-inline:3px solid var(--ink);background:var(--white);white-space:nowrap}
+.board .sc i{font-style:normal;color:var(--red);padding:0 6px}
+.qs{list-style:none;padding:0;display:grid;gap:22px;margin:0}
+.q{background:var(--white);border:2px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:20px 20px 18px}
+.q .qtop{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:10px}
+.q .qn{font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--ink);border-radius:99px;padding:2px 12px;background:var(--blue);color:#fff}
+.q .win{font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--ink);border-radius:99px;padding:2px 12px;background:#22E07A}
+.q .win.tie{background:var(--yel)}
+.q h3{font-size:clamp(24px,6vw,30px);margin-bottom:12px}
+.vsrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.vsrow div{border:2px solid var(--ink);border-radius:14px;padding:10px 12px;background:var(--paper)}
+.vsrow div.w{background:#DFFBEA}
+.vsrow small{display:block;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.vsrow b{display:block;font-family:"Lilita One";font-weight:400;font-size:clamp(26px,7vw,34px);line-height:1.1}
+.vsrow span{display:block;font-size:14px;font-weight:600;color:var(--muted);line-height:1.4}
+.q p{font-size:16px;color:var(--muted);margin:0 0 6px}
+.q p:last-child{margin:0}
+.math{font-size:14px;font-weight:700;color:var(--ink)}
+.tbl-wrap{overflow-x:auto;border:2px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);background:var(--white);margin-bottom:12px}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:2px solid var(--paper-2)}
+thead th{background:var(--ink);color:#fff;font-weight:800;font-size:14px;letter-spacing:.04em}
+tbody th{font-weight:800;width:30%}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.fine{font-size:14px;color:var(--muted)}
+.pick{display:grid;gap:16px;margin:0 0 8px}
+.pick .ink-card{padding:18px 20px}
+.pick h3{font-size:24px;margin-bottom:6px}
+.pick ul{margin:0;padding-left:20px;font-size:16px}
+.pick li{margin-bottom:4px}
+.srcs{font-size:15px;padding-left:20px}
+.srcs li{margin-bottom:6px;word-break:break-word}
+.srcs a{display:inline-block;padding:12px 0;margin:-6px 0}
+.board .tm small,.vsrow small{font-size:13px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 10px}
+@media(min-width:820px){.pick{grid-template-columns:1fr 1fr}.q{padding:24px 26px 22px}}
+@media(max-width:639px){
+ table{min-width:0}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;padding:12px 14px;border-bottom:2px solid var(--paper-2)}
+ tbody tr:last-child{border-bottom:0}
+ tbody th{grid-column:1/-1;width:auto;padding:0 0 6px;border:0}
+ tbody td{padding:0;border:0;font-size:15px}
+ tbody td:before{display:block;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+ tbody td:nth-of-type(1):before{content:"Kit"}
+ tbody td:nth-of-type(2):before{content:"beehiiv"}
+}
+</style>
 </head>
 <body>
 <div class="disc"><span class="d-only">Some links are affiliate links: we may earn a commission, at no cost to you.</span><span class="m-only">We may earn from affiliate links.</span> <a href="../disclosure.html">Disclosure</a></div>
@@ -25,17 +80,108 @@
 </div></header>
 <main>
 <section class="stage page-top"><div class="wrap">
-<span class="chip">Duel · Coming soon</span>
+<span class="chip">Duel 1 · Email tools</span>
 <div><div class="title-box"><h1>Kit <span class="l2" style="display:inline;color:var(--red)">vs</span> beehiiv</h1></div></div>
-<p class="lead">We are checking the official pages for both tools. The full comparison goes up here once it is done.</p>
+<p class="lead">Four questions about price, official pages only. On our 4 questions Kit wins 2–1, but the right pick depends on your list size and what you sell.</p>
+<div class="board" role="img" aria-label="Final score: Kit 2, beehiiv 1, plus one tie">
+<div class="tm a"><small>TOOL A</small>Kit</div>
+<div class="sc">2<i>–</i>1</div>
+<div class="tm b"><small>TOOL B</small>beehiiv</div>
+</div>
+<span class="checked">Prices checked Dec 1, 2026 · USD · regular prices, no promos</span>
 </div></section>
+
 <section class="paper tight"><div class="wrap prose">
-<h2>Full comparison coming soon</h2>
-<p>Lock in your guess on the <a href="../index.html#guess">home page</a>, then come back for the reveal.</p>
-<div class="callout"><p><strong>Disclosure:</strong> some links on this site are affiliate links, so we may earn a commission at no extra cost to you. It never changes the verdict. <a href="../disclosure.html">Read the disclosure</a></p></div>
+<div class="callout"><p><strong>Who pays us:</strong> beehiiv pays us a commission if you sign up through our link. We applied to Kit's affiliate program and weren't accepted, so Kit pays us nothing. Every number below comes from the official pages either way. <a href="../disclosure.html">Full disclosure</a></p></div>
+
+<h2>The 4 questions</h2>
+<ol class="qs">
+<li class="q">
+<div class="qtop"><span class="qn">Question 1</span><span class="win">Point: Kit</span></div>
+<h3>Which free plan holds more subscribers?</h3>
+<div class="vsrow"><div class="w"><small>Kit</small><b>10,000</b><span>free subscribers</span></div><div><small>beehiiv</small><b>2,500</b><span>free subscribers</span></div></div>
+<p>Kit's free plan holds 4x more subscribers <span class="math">(10,000 ÷ 2,500, our math)</span>.</p>
+<p>Catch: neither free plan runs automations. Kit Free sends unlimited broadcasts, but no automations or sequences. beehiiv Free sends one welcome email.</p>
+</li>
+<li class="q">
+<div class="qtop"><span class="qn">Question 2</span><span class="win">Point: Kit</span></div>
+<h3>1,000 subscribers, with automations. Who's cheaper?</h3>
+<div class="vsrow"><div class="w"><small>Kit · Creator</small><b>$39/mo</b><span>billed monthly</span></div><div><small>beehiiv · Lite</small><b>$59/mo</b><span>billed monthly</span></div></div>
+<p>Billed yearly: Kit $33/mo ($390 a year) vs beehiiv $49/mo.</p>
+<p>These are each tool's cheapest paid plan with automations. Kit Creator allows unlimited automations. beehiiv Lite allows up to 10 live ones.</p>
+</li>
+<li class="q">
+<div class="qtop"><span class="qn">Question 3</span><span class="win">Point: beehiiv</span></div>
+<h3>You sell a $20 product. Who takes less?</h3>
+<div class="vsrow"><div><small>Kit</small><b>$1.00</b><span>3.5% + 30¢, card fees included</span></div><div class="w"><small>beehiiv</small><b>$0.88</b><span>0% beehiiv + Stripe 2.9% + 30¢</span></div></div>
+<p>beehiiv takes 0%, but Stripe still charges you. The real gap is 12¢ per $20 sale <span class="math">(our math)</span>.</p>
+<p class="fine">US cards at the standard US Stripe rate. Stripe charges more on international cards. Plan price not included. Kit's pricing table says its fee includes card processing. Two of Kit's feature pages describe it as 0.6% + card fees instead. We use the pricing table.</p>
+</li>
+<li class="q">
+<div class="qtop"><span class="qn">Final question</span><span class="win tie">Tie</span></div>
+<h3>10,000 subscribers, with automations, billed monthly.</h3>
+<div class="vsrow"><div><small>Kit · Creator</small><b>$139/mo</b><span>billed monthly</span></div><div><small>beehiiv · Lite</small><b>$139/mo</b><span>billed monthly</span></div></div>
+<p>Exactly the same. Billed yearly, Kit is about $3 a month cheaper: $116/mo ($1,390 a year) vs beehiiv $119/mo.</p>
+<p class="fine">Kit's free plan also reaches 10,000 subscribers, at $0, but without automations.</p>
+</li>
+</ol>
+
+<h2>Which one fits you</h2>
+<div class="pick">
+<div class="ink-card"><h3>Kit fits if…</h3><ul>
+<li>You're starting from zero and want the bigger free plan of the two (10,000 subscribers).</li>
+<li>You need automations at around 1,000 subscribers ($39 vs $59 a month), with no cap on how many.</li>
+<li>You want sales fees with card processing already included (3.5% + 30¢).</li>
+</ul></div>
+<div class="ink-card"><h3>beehiiv fits if…</h3><ul>
+<li>You sell a few products many times and every cent per sale counts (0% beehiiv fee, Stripe fee on top). Product limit: 1 on Free, 3 on Lite, unlimited on Pro.</li>
+<li>You want its built-in ad network (from the Lite plan up, eligibility rules apply).</li>
+<li>You want to try Pro features first: a 14-day Pro trial, no card needed, with some limits.</li>
+</ul></div>
+</div>
+
+<h2>Full side by side</h2>
+<div class="tbl-wrap"><table>
+<thead><tr><th scope="col">Checked Dec 1, 2026</th><th scope="col">Kit</th><th scope="col">beehiiv</th></tr></thead>
+<tbody>
+<tr><th scope="row">Free plan up to</th><td>10,000 subscribers</td><td>2,500 subscribers</td></tr>
+<tr><th scope="row">Automations on free</th><td>No (broadcasts only)</td><td>No (one welcome email)</td></tr>
+<tr><th scope="row">Selling on free</th><td>Digital products and paid subscriptions (Stripe needed)</td><td>1 simple digital product (links, files). Paid subscriptions start on Lite</td></tr>
+<tr><th scope="row">Cheapest paid plan</th><td>Creator</td><td>Lite</td></tr>
+<tr><th scope="row">Automations on it</th><td>Unlimited</td><td>Up to 10 live</td></tr>
+<tr><th scope="row">1,000 subs, monthly</th><td>$39/mo</td><td>$59/mo</td></tr>
+<tr><th scope="row">1,000 subs, yearly</th><td>$33/mo ($390/yr)</td><td>$49/mo</td></tr>
+<tr><th scope="row">10,000 subs, monthly</th><td>$139/mo</td><td>$139/mo</td></tr>
+<tr><th scope="row">10,000 subs, yearly</th><td>$116/mo ($1,390/yr)</td><td>$119/mo</td></tr>
+<tr><th scope="row">Fee per sale</th><td>3.5% + 30¢, card fees included</td><td>0% + Stripe (2.9% + 30¢)</td></tr>
+<tr><th scope="row">Free trial</th><td>14 days on Creator and Pro, no card</td><td>14 days of Pro, no card, with some limits</td></tr>
+<tr><th scope="row">Ads in your newsletter</th><td>Sponsorships on Creator and Pro. Kit keeps 23.5%</td><td>beehiiv Ad Network from Lite up. beehiiv's cut is not published</td></tr>
+</tbody>
+</table></div>
+<p class="fine">USD prices shown on each pricing page, without promos. Prices change: if this page is more than a month old, check the official pages before you pay. "Our math" means we calculated it from the official numbers.</p>
+
+<h2>Try them</h2>
 <!-- AFFILIATE-LINKS-HERE -->
-<div class="slot" data-slot="affiliate-links" hidden><p>Affiliate buttons will appear here once the comparison is published.</p></div>
+<div class="go">
+<a class="btn yel" href="https://www.beehiiv.com/?via=basem-ibrahim" rel="sponsored nofollow noopener" target="_blank">Try beehiiv <small>(affiliate link)</small></a>
+<a class="btn" href="https://kit.com/" rel="nofollow noopener" target="_blank">Try Kit <small>(no commission)</small></a>
+</div>
 <!-- /AFFILIATE-LINKS-HERE -->
+<p class="fine">We earn from the beehiiv link only. Kit's link is a plain link to their site.</p>
+
+<h2>Sources</h2>
+<ol class="srcs">
+<li>Kit pricing and selling fees: <a href="https://kit.com/pricing" rel="nofollow noopener" target="_blank">kit.com/pricing</a></li>
+<li>Kit free plan: <a href="https://help.kit.com/en/articles/16627071-the-kit-free-plan" rel="nofollow noopener" target="_blank">help.kit.com: The Kit Free plan</a></li>
+<li>Kit selling fees: <a href="https://help.kit.com/en/articles/4199324-sell-digital-products-with-kit-overview-and-faqs" rel="nofollow noopener" target="_blank">help.kit.com: Sell digital products with Kit</a></li>
+<li>Kit sponsorships: <a href="https://help.kit.com/en/articles/8532157-monetizing-your-emails-with-kit-newsletter-sponsorships" rel="nofollow noopener" target="_blank">help.kit.com: Newsletter sponsorships</a></li>
+<li>beehiiv pricing: <a href="https://www.beehiiv.com/pricing" rel="nofollow noopener" target="_blank">beehiiv.com/pricing</a></li>
+<li>beehiiv automations: <a href="https://www.beehiiv.com/features/automations" rel="nofollow noopener" target="_blank">beehiiv.com/features/automations</a></li>
+<li>beehiiv digital products: <a href="https://www.beehiiv.com/support/article/36315392222615-creating-digital-products-for-your-website" rel="nofollow noopener" target="_blank">beehiiv support: Creating digital products</a></li>
+<li>beehiiv free trial: <a href="https://www.beehiiv.com/support/article/22101553752471-what-s-available-during-a-free-trial" rel="nofollow noopener" target="_blank">beehiiv support: What's available during a free trial</a></li>
+<li>beehiiv ad network: <a href="https://www.beehiiv.com/ad-network" rel="nofollow noopener" target="_blank">beehiiv.com/ad-network</a></li>
+</ol>
+
 <p class="back"><a class="btn" href="../index.html">Back to home</a></p>
 </div></section>
 </main>
