@@ -241,3 +241,6 @@ footer .wm{font-size:24px;color:var(--ink)}
  .hero-grid{grid-template-areas:"intro guess" "extra guess";grid-template-rows:auto 1fr;row-gap:26px}
  .h-extra{align-self:start}
 }
+
+/* ---- v2.2 (2026-12-01): the tilted tapes stuck out ~11px and made phones scroll sideways. Clip horizontal overflow (hidden = fallback for old browsers). ---- */
+body{overflow-x:hidden;overflow-x:clip}
